@@ -46,6 +46,14 @@ The written Tableau dashboard justification describes four complementary views, 
 | Average sales by customer | How does customer purchasing vary across categories? |
 | Customer percentage by category | Which categories account for more customers? |
 
+### Historical Tableau dashboard screenshot
+
+![Superstore dashboard showing sales and profit by year, category profitability, and customer analysis](images/superstore-tableau-dashboard.webp)
+
+*Original dashboard screenshot supplied by the project author. It provides visual evidence of the analysis, rather than a live interactive workbook.*
+
+**Quality note:** The displayed customer percentages do not sum to 100%, and the metric labelled “Profit Ratio Aggregated” is displayed as currency. These calculations and labels need validation before the charts are used as customer shares or profit-margin rates.
+
 ## Reported findings
 
 - Tables recorded the lowest reported subcategory profit (−22,426), while copiers recorded the highest (106,752).
@@ -62,6 +70,6 @@ These figures and comparisons come from the original written assignment. They ha
 
 The historical archive contains academic design and dashboard-justification documents. Its Tableau workbook entries are placeholders rather than runnable workbooks, and no live Tableau dashboard is currently available here.
 
-A future update could include sanitized schema diagrams, dashboard screenshots, a reproducible workbook and a permitted sample dataset. Original assessment materials should be reviewed for privacy and redistribution permissions before sharing.
+The original dashboard screenshot is included above. A future update could include sanitized schema diagrams, a reproducible workbook and a permitted sample dataset. Original assessment materials should be reviewed for privacy and redistribution permissions before sharing.
 
 This is a collaborative coursework project, not a claim of an individual production deployment.
