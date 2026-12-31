@@ -68,7 +68,7 @@ These figures and comparisons come from the original written assignment. They ha
 
 ## Repository status and next steps
 
-The original academic design and dashboard-justification documents are not included in this portfolio's current files. No working Tableau workbook or live interactive dashboard is available here.
+The historical archive contains academic design and dashboard-justification documents. Its Tableau workbook entries are placeholders rather than runnable workbooks, and no live Tableau dashboard is currently available here.
 
 The original dashboard screenshot is included above. A future update could include sanitized schema diagrams, a reproducible workbook and a permitted sample dataset. Original assessment materials should be reviewed for privacy and redistribution permissions before sharing.
 
